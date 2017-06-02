@@ -2,11 +2,10 @@
 Заблокировать в chrome сайт или конкретную страницу
 [В интернет-магазине Chrome](https://chrome.google.com/webstore/detail/chocolate/bgiihcpdiafnnaajljnckpdifdfikmdf?hl=ru)
 
-### v0.3
-
-
-
+### v1.1
 > Проверка на аргумент
+> Возможность удалять страници из списка блокированных.
+> Возможность заблокировать сайт или страницу
 ```js
     // blockPage.js
     function createURL(str){
@@ -26,13 +25,6 @@
             return console.error("blockPage - передано query:"+query);
         }
     }
-```
-
-### v0.2
-> 1. Возможность удалять страници из списка блокированных.
-> 2. Возможность заблокировать сайт или страницу
-
-```js
     myModel.blockPage = function(key, value, query){
         
         if(query === "url"){
@@ -63,7 +55,7 @@
     }
 ```
 
-### v0.1
+### v1.0
 > 1. Блокировка URL
 ```js
 (function(){
